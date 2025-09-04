@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RM Aircons</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #f0f4f8;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #007BFF, #0056b3);
+      color: white;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    header img {
+      height: 80px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      width: 100%;
+      text-align: center;
+      margin: 5px 0 0 0;
+      font-size: 1rem;
+    }
+
+    /* Navigation */
+    nav {
+      background: #0056b3;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00aaff;
+    }
+
+    /* Sections */
+    section {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #007BFF;
+    }
+
+    img {
+      border-radius: 8px;
+      margin: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #007BFF;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0056b3;
+    }
+
+    footer {
+      background: #0056b3;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    /* Specials / Gallery styling */
+    .specials-images {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 15px;
+    }
+    .specials-images img {
+      width: 300px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .specials-images img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Brands styling */
+    .brand-logos {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      margin-top: 15px;
+    }
+    .brand-logos img {
+      height: 60px;
+      object-fit: contain;
+      background: white;
+      padding: 5px;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .brand-logos img:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="logo.png" alt="RM Aircons Logo">
+    <div>
+      <h1>RM Aircons</h1>
+      <p>Reliable, professional, and affordable air conditioning solutions</p>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#specials">Specials</a>
+    <a href="#brands">Brands</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About RM Aircons</h2>
+    <p>At RM Aircons, we aim to provide you with the most competitive prices, coupled with exceptional workmanship and backed by first-class guarantees. As accredited installers and service providers for all major and household brands, we take pride in delivering reliable, professional, and affordable air conditioning solutions.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Servicing and maintenance of all air conditioners</li>
+      <li>Supplying all leading air conditioner brands</li>
+      <li>Installing air conditioners from all brands</li>
+    </ul>
+    <p>Whether you’re looking to keep your home cool and comfortable or need a trusted partner for your business, RM Aircons ensures quality service and lasting results every time.</p>
+  </section>
+
+  <!-- Specials Section -->
+  <section id="specials">
+    <h2>Specials</h2>
+    <div class="specials-images">
+      <img src="aircon1.png" alt="Aircon Installation Special">
+      <!-- Add more special images here if needed -->
+    </div>
+    <p>Check out our current special offers on air conditioners and maintenance services!</p>
+  </section>
+
+  <!-- Brands Section -->
+  <section id="brands">
+    <h2>Brands We Install</h2>
+    <div class="brand-logos">
+      <img src="samsung-hvac-logo.png" alt="Samsung Logo">
+      <img src="Alaska.png" alt="Alaska Logo">
+      <img src="jet air.png" alt="Jet Air Logo">
+      <!-- Add more brand logos here -->
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <strong>rifsmaintenance@gmail.com</strong></p>
+    <p>Phone: <strong>+27 81 473 9976</strong></p>
+    <a href="mailto:rifsmaintenance@gmail.com" class="btn">Email Us</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 RM Aircons | Quality Service Guaranteed</p>
+  </footer>
+</body>
+</html>
